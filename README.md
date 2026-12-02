@@ -16,10 +16,31 @@
   3. 點選病人病歷時動態呼叫 Gemini 進行分析，輸出緊急程度分數、情緒狀態分析、臨床重點摘要與可能風險提示，並支援重新分析
 - **FHIR 資料整合**：透過後端服務串接 FHIR 資源管理掛號與臨床觀察紀錄。
 
+## 畫面預覽
+
+### 首頁與病人端掛號流程
+
+- **首頁身分分流（病人端／醫師端）**
+  ![首頁身分分流](docs/screenshots/HOME.png)
+
+- **病人端四步驟掛號（步驟一：選擇看診日期與醫師）**
+  ![病人端掛號步驟一](docs/screenshots/PATIENT.png)
+
+### 醫師端登入、病歷檢視與 AI 輔助判斷
+
+- **醫師端登入介面**
+  ![醫師端登入介面](docs/screenshots/DOCTOR-1.png)
+
+- **醫師端看診工作區（病人清單排序與病歷檢視）**
+  ![醫師端看診工作區與病歷檢視](docs/screenshots/DOCTOR-2.png)
+
+- **AI 輔助判斷結果（緊急程度分數、情緒狀態、重點摘要與風險提示）**
+  ![AI 輔助判斷結果](docs/screenshots/DOCTOR-3.png)
+
 ## 技術棧
 
-- **前端**：Vue 3, Vite, Axios
-- **後端**：Node.js, Express, `@google/genai`, Axios, dotenv
+- **前端**：Vue 3, JavaScript, HTML, CSS
+- **後端**：Node.js, Express, `@google/genai`, dotenv
 - **醫療標準與 AI**：HL7 FHIR / TW Core IG, Google Gemini API
 
 ## 專案結構
@@ -28,6 +49,13 @@
 .
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/
+│       ├── HOME.png
+│       ├── PATIENT.png
+│       ├── DOCTOR-1.png
+│       ├── DOCTOR-2.png
+│       └── DOCTOR-3.png
 ├── backend/
 │   ├── .env.example
 │   ├── package.json
